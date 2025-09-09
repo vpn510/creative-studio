@@ -46,8 +46,8 @@ const Navbar = () => {
                {navItems.map((item) => (
                   <ScrollLink
                      key={item.name}
-                     // to={item.id}
-                     to={item.path}
+                     to={item.id}
+                     // to={item.path}
                      {...linkProps}
                      activeClass={activeClass}
                      className={baseLinkClass}
